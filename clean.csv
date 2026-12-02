@@ -1,0 +1,28 @@
+record_id,customer_id,domain,service,billing_cycle_months,amount_pkr,registered_on,renews_on,status,contact_email
+R-001,CUST-101,alnoortextiles.pk,Business Hosting,12,19990.00,2024-08-03,2026-08-03,active,billing@alnoortextiles.pk
+R-002,CUST-102,lahorefoods.com.pk,.com.pk Domain,24,3899.00,2025-12-25,2026-08-08,active,admin@lahorefoods.com.pk
+R-003,CUST-103,khybertraders.pk,Personal Hosting,12,6990.00,2025-12-25,2026-08-10,active,ops@khybertraders.pk
+R-004,CUST-104,indusmedics.pk,SSL Certificate,12,4500.00,2025-08-12,2026-08-12,pending_renewal,it@indusmedics.pk
+R-005,CUST-105,crescentsteel.com.pk,Professional Hosting,12,39990.00,2024-08-14,2026-08-14,active,accounts@crescentsteel.com.pk
+R-007,CUST-107,greenvalley.org.pk,.org.pk Domain,24,3899.00,2024-08-16,2026-08-16,active,info@greenvalley.org.pk
+R-008,CUST-108,raviengineering.com,Business Hosting,12,19990.00,2025-08-18,2026-08-18,cancelled,billing@raviengineering.com
+R-010,CUST-109,shalimarmotors.pk,WP Business,12,14500.00,2024-08-20,2026-08-20,active,support@shalimarmotors.pk
+R-011,CUST-110,chenabexports.com.pk,Cloud VPS Business,12,54990.00,2025-08-22,2026-08-22,suspended,accounts@chenabexports.com.pk
+R-012,CUST-111,margallatours.pk,Personal Hosting,12,-6990.00,2025-08-05,2026-08-05,refunded,finance@margallatours.pk
+R-013,CUST-112,karachicargo.net.pk,.net.pk Domain,24,3899.00,2024-08-25,2026-08-25,active,admin@karachicargo.net.pk
+R-014,CUST-113,multanceramics.pk,SSL Certificate,12,4500.00,,2026-08-26,active,sales@multanceramics.pk
+R-015,CUST-114,quettafruits.com.pk,WP Starter,12,5990.00,2025-08-28,2026-08-28,active,info@quettafruits.com.pk
+R-017,CUST-116,sialkotsports.com,Professional Hosting,12,39990.00,2024-09-01,2026-09-01,active,accounts@sialkotsports.com
+R-018,CUST-117,faisalabadloom.pk,Personal Hosting,12,6990.00,2024-09-02,2026-09-02,active,admin@faisalabadloom.pk
+R-020,CUST-118,hyderabadcrafts.pk,.pk Domain,24,3899.00,2024-07-15,2026-07-15,active,info@hyderabadcrafts.pk
+R-021,CUST-119,islamabadcloud.pk,Premium VPS Pro,1,5500.00,2026-01-10,2026-08-10,active,billing@islamabadcloud.pk
+R-022,CUST-120,rawalpindibooks.com,WP Pro,12,24990.00,,2026-08-19,active,orders@rawalpindibooks.com
+R-023,CUST-121,gujranwalasteel.pk,Business Hosting,12,19990.00,2025-10-10,2026-10-10,active,accounts@gujranwalasteel.pk
+R-025,CUST-123,sukkursolar.pk,Cloud VPS Starter,12,38490.00,2025-08-14,2026-08-14,active,finance@sukkursolar.pk
+R-026,CUST-124,gwadarlogistics.com.pk,Dedicated Server,12,137490.00,2025-08-27,2026-08-27,active,billing@gwadarlogistics.com.pk
+R-028,CUST-126,gilgitadventures.pk,.pk Domain,24,3899.00,2024-08-30,2026-08-30,active,info@gilgitadventures.pk
+R-029,CUST-127,skarduhotels.com.pk,WP Business,12,19990.00,2025-08-17,2026-08-17,active,
+R-031,CUST-129,abbottabadedu.edu.pk,.edu.pk Domain,24,3899.00,2024-09-12,2026-09-12,active,admin@abbottabadedu.edu.pk
+R-032,CUST-130,mirpurtextiles.co.uk,Reseller R1,12,11990.00,2025-08-04,2026-08-04,cancelled,ops@mirpurtextiles.co.uk
+R-033,CUST-131,swatvalleyresort.pk,WP Starter,12,5990.00,2025-08-04,2026-08-04,active,reservations@swatvalleyresort.pk
+R-034,CUST-132,chitraltreks.pk,Personal Hosting,12,6990.50,2025-11-20,2026-11-20,active,info@chitraltreks.pk

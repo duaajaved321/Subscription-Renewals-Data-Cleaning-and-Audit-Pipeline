@@ -1,0 +1,81 @@
+record_id,field,raw_value,problem,action_taken
+R-001,domain,https://WWW.AlNoorTextiles.pk/,Non-canonical domain representation,Normalized domain to 'alnoortextiles.pk'
+R-001,amount,"Rs. 19,990",Currency prefix or thousand separators in amount,Normalized amount to 19990.00 PKR
+R-001,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-002,renews_on,08/08/2026,Ambiguous/non-ISO numeric date (symmetric day and month <= 12),Normalized DD/MM/YYYY to ISO 2026-08-08
+R-002,registered_on,25/12/2025,Non-ISO numeric date (DD/MM/YYYY),Converted DD/MM/YYYY to ISO 2025-12-25
+R-003,domain,http://www.khybertraders.pk/home,Non-canonical domain representation,Normalized domain to 'khybertraders.pk'
+R-003,billing_cycle,1 yr,Text billing cycle unit,Converted '1 yr' to 12 months
+R-003,amount,"PKR 6,990.00",Currency prefix or thousand separators in amount,Normalized amount to 6990.00 PKR
+R-003,registered_on,12/25/2025,Non-ISO US numeric date (MM/DD/YYYY),Auto-resolved MM/DD/YYYY to ISO 2025-12-25
+R-003,status,ACTIVE,Non-canonical status value,Normalized status 'ACTIVE' to 'active'
+R-004,domain,  indusmedics.pk  ,Non-canonical domain representation,Normalized domain to 'indusmedics.pk'
+R-004,renews_on,12/08/2026,Ambiguous numeric date (both day and month <= 12),Applied PK locale default (DD/MM/YYYY) -> 2026-08-12
+R-004,status,Pending Renewal,Non-canonical status value,Normalized status 'Pending Renewal' to 'pending_renewal'
+R-005,domain,www.crescentsteel.com.pk,Non-canonical domain representation,Normalized domain to 'crescentsteel.com.pk'
+R-005,amount,"39,990",Currency prefix or thousand separators in amount,Normalized amount to 39990.00 PKR
+R-005,renews_on,14/08/2026,Non-ISO numeric date (DD/MM/YYYY),Converted DD/MM/YYYY to ISO 2026-08-14
+R-005,registered_on,14/08/2024,Non-ISO numeric date (DD/MM/YYYY),Converted DD/MM/YYYY to ISO 2024-08-14
+R-005,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-006,amount,USD 35.00,Non-PKR currency (USD) cannot be converted without official FX rate,Dropped from PKR dataset; flagged for FX billing review
+R-007,domain,https://greenvalley.org.pk/,Non-canonical domain representation,Normalized domain to 'greenvalley.org.pk'
+R-007,amount,"Rs 3,899",Currency prefix or thousand separators in amount,Normalized amount to 3899.00 PKR
+R-007,renews_on,08/16/2026,Non-ISO US numeric date (MM/DD/YYYY),Auto-resolved MM/DD/YYYY to ISO 2026-08-16
+R-007,registered_on,08/16/2024,Non-ISO US numeric date (MM/DD/YYYY),Auto-resolved MM/DD/YYYY to ISO 2024-08-16
+R-007,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-008,amount,"PKR 19,990",Currency prefix or thousand separators in amount,Normalized amount to 19990.00 PKR
+R-008,status,Cancelled,Non-canonical status value,Normalized status 'Cancelled' to 'cancelled'
+R-009,amount,"12,990","Conflicting duplicate with R-010 on (CUST-109, shalimarmotors.pk, WP Business, 2026-08-20): R-009=12990.00 vs R-010=14500.00 PKR",Dropped superseded record; retained latest record R-010 (14500.00 PKR)
+R-010,domain,www.shalimarmotors.pk,Non-canonical domain representation,Normalized domain to 'shalimarmotors.pk'
+R-010,amount,"PKR 14,500",Currency prefix or thousand separators in amount,Normalized amount to 14500.00 PKR
+R-010,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-010,amount,"PKR 14,500","Conflicting duplicate group (R-009=12990.00 vs R-010=14500.00 PKR) on (CUST-109, shalimarmotors.pk, WP Business, 2026-08-20)",Retained latest/higher invoiced record R-010 (14500.00 PKR) and flagged for billing review
+R-011,amount,"54,990",Currency prefix or thousand separators in amount,Normalized amount to 54990.00 PKR
+R-011,status,Suspended,Non-canonical status value,Normalized status 'Suspended' to 'suspended'
+R-012,amount,"(6,990)",Accounting negative in parentheses,Parsed as negative PKR amount (-6990.00)
+R-012,status,Refunded,Non-canonical status value,Normalized status 'Refunded' to 'refunded'
+R-013,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-014,domain,http://MultanCeramics.pk,Non-canonical domain representation,Normalized domain to 'multanceramics.pk'
+R-014,amount,"Rs. 4,500",Currency prefix or thousand separators in amount,Normalized amount to 4500.00 PKR
+R-014,registered_on,2025-02-30,Impossible calendar date '2025-02-30',Cleared invalid registered_on to blank; kept renewal record and flagged for audit
+R-014,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-015,renews_on,2026/08/28,Non-ISO slash date (YYYY/MM/DD),Converted to ISO 2026-08-28
+R-016,amount,,Missing renewal amount,Dropped record; requires manual invoice lookup
+R-017,amount,"Rs. 39,990",Currency prefix or thousand separators in amount,Normalized amount to 39990.00 PKR
+R-017,renews_on,01/09/2026,Ambiguous numeric date (both day and month <= 12),Applied PK locale default (DD/MM/YYYY) -> 2026-09-01
+R-017,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-018,amount,"6,990",Currency prefix or thousand separators in amount,Normalized amount to 6990.00 PKR
+R-018,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-019,record_id,R-019,"Exact duplicate of R-018 on (CUST-117, faisalabadloom.pk, Personal Hosting, 2026-09-02)",Dropped duplicate record; retained primary record R-018
+R-020,amount,"Rs. 3,899",Currency prefix or thousand separators in amount,Normalized amount to 3899.00 PKR
+R-020,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-021,amount,"5,500",Currency prefix or thousand separators in amount,Normalized amount to 5500.00 PKR
+R-021,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-022,amount,"PKR 24,990",Currency prefix or thousand separators in amount,Normalized amount to 24990.00 PKR
+R-022,registered_on,31/04/2025,Impossible calendar date '31/04/2025' (DD/MM/YYYY),Cleared invalid registered_on to blank; kept renewal record and flagged for audit
+R-022,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-023,amount,"19,990",Currency prefix or thousand separators in amount,Normalized amount to 19990.00 PKR
+R-023,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-024,renews_on,2026-09-15 -> 2026-08-11,Logical date anomaly: renews_on (2026-08-11) is earlier than registered_on (2026-09-15),Dropped record; flagged for contract timeline verification
+R-025,amount,"Rs 38,490",Currency prefix or thousand separators in amount,Normalized amount to 38490.00 PKR
+R-025,renews_on,"Aug 14, 2026",Written month date format,Converted written date to ISO 2026-08-14
+R-025,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-026,amount,"137,490",Currency prefix or thousand separators in amount,Normalized amount to 137490.00 PKR
+R-026,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-027,domain,not-a-valid-domain,Invalid domain syntax (missing valid TLD or illegal characters),Dropped record
+R-028,billing_cycle,2 years,Text billing cycle unit,Converted '2 years' to 24 months
+R-028,amount,"3,899",Currency prefix or thousand separators in amount,Normalized amount to 3899.00 PKR
+R-028,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-029,amount,"19,990",Currency prefix or thousand separators in amount,Normalized amount to 19990.00 PKR
+R-029,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-029,contact_email,accounts@@skarduhotels.com.pk,Invalid email syntax (must contain exactly one '@' and no spaces),Cleared invalid contact_email; flagged record for CRM update
+R-030,billing_cycle,0,Non-positive billing cycle (0 months),Dropped record
+R-031,amount,"Rs. 3,899",Currency prefix or thousand separators in amount,Normalized amount to 3899.00 PKR
+R-031,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-032,amount,"11,990",Currency prefix or thousand separators in amount,Normalized amount to 11990.00 PKR
+R-032,status,canceled,Non-canonical status value,Normalized status 'canceled' to 'cancelled'
+R-033,amount,"5,990",Currency prefix or thousand separators in amount,Normalized amount to 5990.00 PKR
+R-033,registered_on,04-Aug-2025,Written month date format,Converted written date to ISO 2025-08-04
+R-033,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
+R-034,amount,"Rs. 6,990.50",Currency prefix or thousand separators in amount,Normalized amount to 6990.50 PKR
+R-034,status,Active,Non-canonical status value,Normalized status 'Active' to 'active'
